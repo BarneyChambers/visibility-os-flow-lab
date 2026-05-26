@@ -17,6 +17,7 @@ A deliberately tiny repository for end-to-end testing of Visibility OS opportuni
 from flow_lab.calculator import add, multiply
 
 add(2, 3)       # 5
+add(-2, 3)      # 1
 multiply(2, 3)  # 6
 ```
 
